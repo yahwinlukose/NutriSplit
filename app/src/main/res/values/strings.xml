@@ -1,3 +1,12 @@
 <resources>
     <string name="app_name">NutriSplit</string>
+    <string name="total_eggs_today">TOTAL EGGS TODAY</string>
+    <string name="protein_suffix">%1$d g Protein</string>
+    <string name="weekly_label">Weekly</string>
+    <string name="monthly_label">Monthly</string>
+    <string name="add_egg">Add Egg</string>
+    <string name="undo">Undo</string>
+    <string name="reset">Reset</string>
+    <string name="stats_format">%1$d eggs | %2$d g</string>
+    <string name="egg_count_display">%1$d</string>
 </resources>
